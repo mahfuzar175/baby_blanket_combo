@@ -3,8 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Baby Blanket Combo – Prodhan.com</title>
+<title>Baby Blanket Combo – শিশুর জন্য আরামের নিশ্চয়তা | Prodhan.com</title>
+<link rel="canonical" href="https://prodhan.com/baby-blanket-combo"/>
+<meta name="description" content="নরম ও আরামদায়ক বেবি ব্ল্যাঙ্কেট কম্বো এখন অফার প্রাইসে। ১ পিস, ২ পিস বা ৩ পিস কম্বো বেছে নিন, ক্যাশ অন ডেলিভারিতে ঘরে বসে অর্ডার করুন।">
 <meta name="robots" content="noindex, nofollow">
+<!-- Favicon -->
+<link rel="icon" href="https://storage.biddabari.online/biddabari-bucket/uploads/all/4PCgKQGv93MGiJXMIdyMFGboRpRR2GV8YNam0JIE.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700;800&family=Hind+Siliguri:wght@500;600;700&family=Baloo+Da+2:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -51,6 +55,8 @@ h1,h2,h3{margin:0}
 .site-header .wrap{padding:14px 15px;display:flex;align-items:center}
 .site-title{font-weight:700;font-size:22px;color:#cc3366}
 .site-footer{background:#fff;border-top:1px solid #eee;text-align:center;padding:22px 15px;color:#666;font-size:14px}
+.site-footer a{color:var(--primary);font-weight:700;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
 .site-footer p{margin:0}
 
 /* ---------- Buttons ---------- */
@@ -115,13 +121,23 @@ h1,h2,h3{margin:0}
   width:100%;background:linear-gradient(180deg,#fffde6 0%,#f3ffee 100%);
   border:2px solid #e60000;border-radius:2px;padding:28px 30px;box-shadow:0 4px 14px rgba(0,0,0,.25);
 }
-.hero-title-box h1{font-family:'Baloo Da 2','Anek Bangla',sans-serif;font-size:62px;line-height:1.3;font-weight:800;color:#e60000}
+.hero-title-box h1{text-wrap:balance;font-family:'Baloo Da 2','Anek Bangla',sans-serif;font-size:62px;line-height:1.3;font-weight:800;color:#e60000}
+.hero-title-box h1{display:flex;align-items:center;justify-content:center;gap:.18em}
+.offer-badge{display:block;flex:none;height:2.7em;width:auto;margin:0;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3));animation:badgePulse 1.8s ease-in-out infinite}
+@keyframes badgePulse{0%,100%{transform:scale(1) rotate(-4deg)}50%{transform:scale(1.1) rotate(4deg)}}
 .hero h2{font-size:36px;font-weight:700;line-height:1.45;color:#ffe600;text-shadow:0 2px 6px rgba(0,0,0,.35)}
-.video-box{width:100%;max-width:none;aspect-ratio:16/9;border-radius:14px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.45);background:#000}
+/* ভিডিও: বড় ডিভাইসে ১২২০×৬৮৬px, ছোট ডিভাইসে একই অনুপাতে ছোট হয় */
+.video-box{width:100%;max-width:1220px;aspect-ratio:1220/686;border-radius:14px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.45);background:#000}
 .video-box iframe{width:100%;height:100%;border:0}
+.video-box video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+/* ট্যাবলেট ও মোবাইল: প্রায় চৌকো (১:১) বক্স, ট্যাবলেটে সর্বোচ্চ ৬২০px প্রস্থ */
+@media(max-width:1023px){
+  .video-box{aspect-ratio:1/1;max-width:620px}
+  .video-box video{object-fit:cover}
+}
 @media(max-width:767px){
   .hero{padding:0 0 90px}
-  .hero-title-box h1{font-size:40px;animation:tada 1.5s ease 1}
+  .hero-title-box h1{font-size:clamp(22px,6.4vw,40px);animation:tada 1.5s ease 1}
   .hero h2{font-size:25px}
   .hero-title-box{padding:16px 12px}
   .video-box{animation:fadeInRight .9s both}
@@ -278,12 +294,10 @@ h1,h2,h3{margin:0}
 .summary tfoot tr.total th,.summary tfoot tr.total td{font-size:19px;font-weight:800;border-bottom:0;color:#111}
 .pay-box{background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:12px 14px;margin-bottom:16px;font-size:15px}
 .pay-box strong{display:block;margin-bottom:4px}
-.place-order{width:100%;background:#0f9d8a;color:#fff;font-weight:800;font-size:20px;padding:16px;border:0;border-radius:6px;cursor:pointer;font-family:inherit;box-shadow:0 6px 16px rgba(15,157,138,.3);transition:transform .2s,filter .2s}
+.place-order{width:100%;background:#d40000;color:#fff;font-weight:800;font-size:20px;padding:16px;border:0;border-radius:6px;cursor:pointer;font-family:inherit;box-shadow:0 6px 16px rgba(212,0,0,.3);transition:transform .2s,filter .2s}
 .place-order:hover{transform:translateY(-2px);filter:brightness(1.06)}
 .place-order[disabled]{opacity:.65;cursor:wait;transform:none}
 .privacy{font-size:12.5px;color:#6b7280;margin:0 0 14px}
-.success{display:none;text-align:center;background:#ecfdf5;border:2px solid #10b981;border-radius:12px;padding:30px 20px;margin-top:20px}
-.success h3{color:#047857;font-size:26px;margin-bottom:8px}
 @media(max-width:800px){.checkout-grid{grid-template-columns:1fr}}
 
 /* ===== নিচের সেকশনগুলো (স্ক্রিনশট অনুযায়ী) ===== */
@@ -329,8 +343,71 @@ h1,h2,h3{margin:0}
   .best-ribbon{top:40px}
 }
 
+/* ===== কম্বো বেছে নেওয়ার সেকশন ===== */
+.combo-pick{max-width:840px;margin:26px auto 8px;padding:26px 20px 22px;border-radius:22px;background:#fff;border:1px solid #ececec;box-shadow:0 1px 2px rgba(0,0,0,.04),0 20px 46px -14px rgba(0,0,0,.18);position:relative;overflow:hidden}
+.cp-tag{display:flex;width:max-content;max-width:100%;align-items:center;gap:8px;margin:0 auto 12px;background:#fff1f1;border:1px solid #fecaca;color:#b91c1c;font-weight:700;font-size:13px;padding:5px 14px;border-radius:50px}
+.cp-tag .dot{width:8px;height:8px;border-radius:50%;background:#ef4444;animation:pulse-red 1.5s infinite}
+.cp-title{font-size:26px;font-weight:800;text-align:center;color:#0f172a;margin:0 0 6px;line-height:1.3}
+.cp-sub{text-align:center;color:#64748b;font-size:15px;margin:0 0 26px}
+.cp-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cb-card{position:relative;display:flex;align-items:center;gap:14px;padding:14px;border-radius:14px;border:1.5px solid #e6e8ee;background:#fff;cursor:pointer;transition:border-color .25s,background .25s,box-shadow .25s,transform .25s}
+.cb-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(15,23,42,.3)}
+.cb-card input{position:absolute;opacity:0;pointer-events:none}
+.cb-card:focus-within{outline:3px solid rgba(225,29,46,.25);outline-offset:2px}
+.cb-card.on{border-color:#e11d2e;background:#fff1f1;box-shadow:0 10px 24px -14px rgba(225,29,46,.55)}
+.cb-best{display:inline-block;vertical-align:middle;margin-left:4px;background:linear-gradient(90deg,#ef4444,#b91c1c);color:#fff;font-size:11.5px;font-weight:800;line-height:1.5;padding:1px 10px;border-radius:50px;white-space:nowrap;box-shadow:0 3px 8px -2px rgba(185,28,28,.5)}
+.cb-radio{flex:0 0 auto;width:24px;height:24px;border-radius:6px;border:2px solid #b9c0cc;background:#fff;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.cb-radio svg{width:14px;height:14px;fill:#fff;opacity:0;transform:scale(.4);transition:all .2s}
+.cb-card.on .cb-radio{background:#e11d2e;border-color:#e11d2e}
+.cb-card.on .cb-radio svg{opacity:1;transform:scale(1)}
+.cb-img{flex:0 0 auto;width:78px;height:78px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid #eef0f4;display:block}
+.cb-info{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.cb-title{font-size:17px;font-weight:800;color:#1e293b;line-height:1.25}
+.cb-chip{display:inline-flex;align-items:center;gap:6px;background:#e9eef8;color:#3b4d7a;font-size:12.5px;font-weight:700;padding:3px 11px;border-radius:50px}
+.cb-q{display:inline-flex;align-items:center;border:1px solid #bcd0f2;border-radius:8px;overflow:hidden;background:#fff}
+.cb-q button{width:28px;height:28px;border:0;background:#eef4ff;color:#2457c5;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit;line-height:1;padding:0}
+.cb-q button:hover{background:#dce8ff}
+.cb-qv{min-width:34px;text-align:center;font-weight:700;font-size:15px;color:#1e293b}
+.cb-right{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.cb-plabel{font-size:12px;color:#94a3b8;font-weight:600}
+.cb-pnow{font-size:26px;font-weight:800;color:#d91c2b;line-height:1.1}
+.cb-pold{font-size:14px;color:#94a3b8;text-decoration:line-through}
+.cb-psave{margin-top:4px;font-size:12.5px;font-weight:800;color:#15803d;background:#dcfce7;padding:2px 10px;border-radius:50px}
+.cp-cta{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:10px;margin:26px auto 0;max-width:360px;background:linear-gradient(90deg,#fff200,#ffc800);color:#111;font-weight:800;font-size:18px;padding:14px 22px;border-radius:50px;text-decoration:none;box-shadow:0 12px 24px -8px rgba(245,158,11,.75),0 2px 0 rgba(255,255,255,.6) inset;transition:transform .25s,box-shadow .25s;font-family:inherit}
+.cp-cta::after{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:cpShine 3.2s infinite}
+@keyframes cpShine{0%,55%{left:-60%}100%{left:130%}}
+.cp-cta:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 16px 28px -8px rgba(245,158,11,.85)}
+@media(max-width:700px){
+  .combo-pick{padding:22px 12px 18px;margin:20px 8px 8px;border-radius:18px}
+  .cp-title{font-size:21px}
+  .cp-sub{font-size:13.5px;margin-bottom:22px}
+  .cp-grid{grid-template-columns:1fr;gap:16px}
+  .cb-card{gap:10px;padding:12px}
+  .cb-img{width:66px;height:66px}
+  .cb-title{font-size:15px}
+  .cb-pnow{font-size:21px}
+  .cp-cta{font-size:16px}
+}
+.offers-grid.single{grid-template-columns:1fr;max-width:340px}
+.cp-grid.single{grid-template-columns:1fr;max-width:300px;margin:0 auto}
+[data-3pc][hidden],.cb-best[hidden]{display:none!important}
+.cp-grid[data-n="3"] .cb-card:nth-child(3){grid-column:1/-1}
+.cp-grid[data-n="1"]{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+
+/* ===== মোবাইলে সবসময় দেখানো অর্ডার বাটন ===== */
+.sticky-cta{display:none}
+@keyframes stickyPulse{0%,100%{box-shadow:0 6px 16px rgba(212,0,0,.35)}50%{box-shadow:0 6px 24px rgba(212,0,0,.7)}}
+@media(max-width:767px){
+  .sticky-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:999;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 -6px 20px rgba(0,0,0,.12)}
+  .sticky-cta[hidden]{display:none}
+  .sticky-order{display:block;width:100%;background:#d40000;color:#fff;font-weight:800;font-size:19px;padding:14px;border:0;border-radius:10px;cursor:pointer;font-family:inherit;animation:stickyPulse 2s infinite}
+  .sticky-order[disabled]{opacity:.65;cursor:wait;animation:none}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+}
+
 /* ===== নতুন চেকআউট ===== */
-.co-title{font-size:32px;font-weight:800;text-align:center;color:#111827;margin:10px 0 26px;line-height:1.3}
+.co-title{font-size:32px;font-weight:800;text-align:center;color:#111827;margin:64px 0 26px;line-height:1.3}
+@media(max-width:640px){.co-title{margin-top:44px}}
 .checkout{max-width:1100px}
 .co-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:start}
 .co-left{background:#fff;border:1px solid #e5e5e5;border-radius:18px;padding:22px;box-shadow:0 4px 16px rgba(0,0,0,.05)}
@@ -361,7 +438,7 @@ h1,h2,h3{margin:0}
 .sum-card{background:#fff;border:1px solid #e5e5e5;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.05)}
 .sum-head{display:flex;justify-content:space-between;padding:12px 16px;font-size:13px;font-weight:700;color:#6b7280;border-bottom:1px solid #eee;background:#fafafa}
 .sum-item{display:flex;gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid #eee}
-.sum-item img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid #eee}
+.sum-item img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:8px;border:1px solid #eee}
 .sum-info{flex:1;min-width:0}
 .sum-info .prod-name{font-size:15px;margin-bottom:2px}
 .sum-info .price-line{font-size:14px}
@@ -377,6 +454,127 @@ h1,h2,h3{margin:0}
 .co-right .place-order{border-radius:12px}
 @media(max-width:800px){.co-grid{grid-template-columns:1fr}.co-title{font-size:25px}.co-left{padding:14px}}
 @media(max-width:420px){.opt-row{grid-template-columns:1fr}}
+
+/* ---------- চেকআউট থেকে পণ্য সরানো / খালি কার্ট ---------- */
+.sum-thumb{position:relative;flex-shrink:0;width:64px;height:64px}
+.rm-item{position:absolute;top:-8px;left:-8px;z-index:2;width:24px;height:24px;padding:0;border-radius:50%;border:2px solid #fff;background:#e53935;color:#fff;font-size:12px;font-weight:700;line-height:1;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.3);transition:background .2s,transform .2s}
+.rm-item:hover{background:#b71c1c;transform:scale(1.12)}
+.sum-empty{margin:16px;padding:38px 16px;text-align:center;border:1px dashed #cfcfcf;border-radius:14px;background:#fefefe}
+.sum-empty p{margin:0;font-size:16px;font-weight:400;color:#555}
+.sum-empty-link{display:inline-block;margin-top:10px;font-size:16px;font-weight:700;color:#d40000;text-decoration:underline}
+.sum-empty[hidden],#sumFull[hidden]{display:none}
+.place-order.is-empty,.sticky-order.is-empty{cursor:not-allowed;animation:none;transform:none;filter:grayscale(.4);box-shadow:none}
+
+/* ---------- ভিডিওর কাস্টম কন্ট্রোল বার (ভলিউম স্লাইডারসহ, সব ডিভাইসে একই) ---------- */
+.video-box{position:relative;cursor:pointer}
+.video-box video{position:relative;z-index:0}
+.vc{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:34px 14px 8px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.72));color:#fff;cursor:default;transition:opacity .3s}
+.video-box.hide .vc{opacity:0;pointer-events:none}
+.vc-row{display:flex;align-items:center;gap:6px;min-height:40px}
+.vc-sp{flex:1}
+.vc-time{font-size:14px;font-weight:500;white-space:nowrap;margin-left:4px;font-family:Arial,sans-serif}
+.vc-btn{flex-shrink:0;width:36px;height:36px;padding:0;border:0;background:transparent;color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:50%}
+.vc-btn:hover{background:rgba(255,255,255,.15)}
+.vc-btn svg{width:24px;height:24px;fill:currentColor}
+.vol-pill{display:flex;align-items:center;gap:2px;height:36px;padding:0 4px 0 14px;border-radius:50px;background:rgba(40,40,40,.85)}
+.vc input[type=range]{margin:0;background:transparent;cursor:pointer;-webkit-appearance:none;appearance:none;touch-action:none}
+.vol-range{--p:0%;width:84px;height:28px}
+.vc-seek{--p:0%;display:block;width:100%;height:18px}
+.vc input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#fff var(--p),rgba(255,255,255,.32) var(--p))}
+.vc input[type=range]::-moz-range-track{height:4px;border-radius:4px;background:rgba(255,255,255,.32)}
+.vc input[type=range]::-moz-range-progress{height:4px;border-radius:4px;background:#fff}
+.vc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:#fff;border:0;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.vc input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:0;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.video-box:fullscreen{max-width:none;width:100vw;height:100vh;aspect-ratio:auto;border-radius:0}
+.video-box:-webkit-full-screen{max-width:none;width:100vw;height:100vh;aspect-ratio:auto;border-radius:0}
+.video-box:fullscreen video{object-fit:contain}
+.video-box:-webkit-full-screen video{object-fit:contain}
+.vol-note{margin-top:-14px;font-size:14px;color:#ffe9e9;text-align:center}
+.vol-note[hidden]{display:none}
+@media(max-width:767px){.vc{padding:30px 10px 6px}.vc-time{font-size:13px}.vol-range{width:64px}.vol-pill{padding-left:10px}.vc-btn{width:34px;height:34px}}
+
+/* ---------- অর্ডার সম্পন্ন পপআপ ও রসিদ ---------- */
+.od-overlay{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(17,24,39,.6)}
+.od-overlay.open{display:flex;animation:odFade .2s ease-out}
+.od-modal{position:relative;width:100%;max-width:480px;max-height:92vh;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;background:#fff;border-radius:22px;padding:28px 20px 20px;display:flex;flex-direction:column;gap:14px;text-align:left;box-shadow:0 30px 70px -20px rgba(0,0,0,.45);animation:odPop .32s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes odFade{from{opacity:0}to{opacity:1}}
+@keyframes odPop{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes odSheetUp{from{transform:translateY(100%)}to{transform:none}}
+@keyframes odDraw{to{stroke-dashoffset:0}}
+.od-close{position:absolute;top:10px;right:12px;width:36px;height:36px;border-radius:50%;border:1px solid #e5e7eb;background:#fff;font-size:22px;line-height:1;cursor:pointer;font-family:inherit}
+.od-check{width:74px;height:74px;margin:0 auto;color:#16a34a}
+.od-check svg{width:100%;height:100%;display:block}
+.od-ring{stroke-dasharray:145;stroke-dashoffset:145;animation:odDraw .6s ease-out .1s forwards}
+.od-tick{stroke-dasharray:40;stroke-dashoffset:40;animation:odDraw .38s ease-out .6s forwards}
+.od-title{text-align:center;font-size:24px;font-weight:700;margin:0}
+.od-sub{text-align:center;margin:-8px 0 0;color:#6b7280;font-size:15px}
+.receipt-header{background:#fff5f5;border:1px solid #fca5a5;border-radius:14px;padding:16px 18px}
+.receipt-order-id{font-weight:800;font-size:17px;word-break:break-all}
+.receipt-details{display:flex;flex-direction:column;gap:8px;font-size:16px;padding-block:10px;border-bottom:1px solid #eee}
+.od-total{display:flex;justify-content:space-between;font-size:19px;font-weight:800}
+.od-note{margin:0;font-size:15px;color:#6b7280;line-height:1.6}
+.od-btn{width:100%;background:#d40000;color:#fff;font-weight:800;font-size:18px;padding:14px;border:0;border-radius:12px;cursor:pointer;font-family:inherit}
+.od-btn:hover{filter:brightness(1.06)}
+@media(max-width:700px){
+  .od-overlay{align-items:flex-end;padding:0}
+  .od-modal{max-width:100%;max-height:94vh;max-height:94dvh;border-radius:22px 22px 0 0;padding-bottom:calc(20px + env(safe-area-inset-bottom,0px));animation:odSheetUp .3s cubic-bezier(.2,.8,.2,1)}
+}
+
+/* ---------- অর্ডার বাটন: আগের সবুজ রঙ + হালকা গ্লসি ইফেক্ট (winter পেজের মতো) ---------- */
+.place-order,.sticky-order{position:relative;overflow:hidden;background-image:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0) 55%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 16px rgba(212,0,0,.3)}
+.place-order::after,.sticky-order::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left 0s;pointer-events:none}
+.place-order:hover::after,.sticky-order:hover::after{left:130%;transition:left .7s ease}
+/* টাচ ডিভাইসে হোভার নেই, তাই কিছুক্ষণ পরপর নিজে নিজে শাইন সরে যায় */
+@keyframes btnShine{0%,60%{left:-60%}100%{left:130%}}
+@media(hover:none){.place-order::after,.sticky-order::after{animation:btnShine 3.8s ease-in-out infinite}}
+.place-order[disabled]::after,.sticky-order[disabled]::after,.place-order.is-empty::after,.sticky-order.is-empty::after{display:none}
+.place-order.is-empty,.sticky-order.is-empty{background-image:none}
+@media(prefers-reduced-motion:reduce){.place-order::after,.sticky-order::after{animation:none!important;transition:none!important}}
+
+/* ---------- ভিডিওর কোণায় "সাউন্ড চালু করুন" বাটন (ভিডিও মিউট থাকলে দেখায়) ---------- */
+.snd-btn{position:absolute;top:12px;left:12px;z-index:4;display:inline-flex;align-items:center;gap:8px;padding:9px 16px 9px 12px;border:0;border-radius:50px;background:rgba(0,0,0,.72);color:#fff;font-family:'Anek Bangla',sans-serif;font-weight:700;font-size:16px;line-height:1.2;cursor:pointer;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);box-shadow:0 4px 14px rgba(0,0,0,.4);animation:sndPulse 1.8s ease-in-out infinite}
+.snd-btn svg{width:22px;height:22px;fill:currentColor;flex-shrink:0}
+.snd-btn[hidden]{display:none}
+.snd-btn:hover{background:rgba(0,0,0,.88)}
+@keyframes sndPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media(max-width:767px){.snd-btn{top:8px;left:8px;padding:7px 12px 7px 9px;font-size:14px;gap:6px}.snd-btn svg{width:19px;height:19px}}
+@media(prefers-reduced-motion:reduce){.snd-btn{animation:none}}
+
+/* ============================================================
+   ট্যাবলেট (৭৬৮–১০২৩px) রেসপন্সিভ — হিরো, সেকশন, কম্বো পিকার, চেকআউট
+   ============================================================ */
+@media(min-width:768px) and (max-width:1023px){
+  .hero-inner{padding:20px 18px 0;gap:22px}
+  .hero-title-box{padding:22px 20px}
+  .hero-title-box h1{font-size:clamp(32px,5.4vw,50px);gap:.15em}
+  .offer-badge{height:2.5em}
+  .hero h2{font-size:30px}
+  .sec{padding:40px 0}
+  .sec .wrap{padding:0 22px}
+  .sec-title{font-size:30px;margin:32px 0 18px}
+  .sec .sec-head{font-size:26px}
+  .soft-box p{font-size:17px}
+  .sec .split{grid-template-columns:1fr 1fr;gap:20px}
+  .sec .split .check-list li,.sec .check-list li{font-size:15px}
+  .sec .btn-order{font-size:24px}
+  .sec .btn-call,.sec .btn-wa{font-size:20px}
+  .sec .full-img{max-width:560px}
+  .offers-grid{max-width:680px}
+  .combo-pick{margin:24px 22px 8px}
+  .co-title{font-size:28px;margin-top:52px}
+  .checkout{padding:0 22px 60px}
+}
+/* ট্যাবলেটে চেকআউট ও কম্বো কার্ড এক কলামে, মাঝখানে সুন্দরভাবে */
+@media(min-width:701px) and (max-width:900px){
+  .cp-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .cp-grid[data-n="3"] .cb-card:nth-child(3){grid-column:auto}
+}
+@media(min-width:801px) and (max-width:1023px){
+  .co-grid{grid-template-columns:1fr;max-width:680px;margin:0 auto}
+}
+@media(min-width:768px) and (max-width:800px){
+  .co-grid{max-width:680px;margin:0 auto}
+}
 </style>
 </head>
 <body>
@@ -386,6 +584,7 @@ h1,h2,h3{margin:0}
   <symbol id="i-cart" viewBox="0 0 576 512"><path d="M528.12 301.319l47.273-208C578.806 78.301 567.391 64 551.99 64H159.208l-9.166-44.81C147.758 8.021 137.93 0 126.529 0H24C10.745 0 0 10.745 0 24v16c0 13.255 10.745 24 24 24h69.883l70.248 343.435C147.325 417.1 136 435.222 136 456c0 30.928 25.072 56 56 56s56-25.072 56-56c0-15.674-6.447-29.835-16.824-40h209.647C430.447 426.165 424 440.326 424 456c0 30.928 25.072 56 56 56s56-25.072 56-56c0-22.172-12.888-41.332-31.579-50.405l5.517-24.276c3.413-15.018-8.002-29.319-23.403-29.319H218.117l-6.545-32h293.145c11.206 0 20.92-7.754 23.403-18.681z"/></symbol>
   <symbol id="i-phone" viewBox="0 0 512 512"><path d="M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z"/></symbol>
   <symbol id="i-wa" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+  <symbol id="i-blanket" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="26" rx="6" fill="currentColor" opacity=".18"/><rect x="6" y="10" width="36" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M6 19h36M6 27h36" stroke="currentColor" stroke-width="2" opacity=".55"/><path d="M13 36v5M19.5 36v5M26 36v5M32.5 36v5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 512 512"><path d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z"/></symbol>
   <symbol id="i-horn" viewBox="0 0 576 512"><path d="M576 240c0-23.63-12.95-44.04-32-55.12V32.01C544 23.26 537.02 0 512 0c-7.12 0-14.19 2.38-19.98 7.02l-85.03 68.03C364.28 109.19 310.66 128 256 128H64c-35.35 0-64 28.65-64 64v96c0 35.35 28.65 64 64 64h33.7c-1.39 10.48-2.18 21.14-2.18 32 0 39.77 9.26 77.35 25.56 110.94 5.19 10.69 16.52 17.06 28.4 17.06h74.28c26.05 0 41.69-29.84 25.9-50.56-16.4-21.52-26.15-48.36-26.15-77.44 0-11.11 1.62-21.79 4.41-32H256c54.66 0 108.28 18.81 150.98 52.95l85.03 68.03a32.023 32.023 0 0 0 19.98 7.02c24.92 0 32-22.78 32-32V295.13C563.05 284.04 576 263.63 576 240zm-96 141.42l-33.05-26.44C392.95 311.78 325.12 288 256 288v-96c69.12 0 136.95-23.78 190.95-66.98L480 98.58v282.84z"/></symbol>
   <symbol id="i-down" viewBox="0 0 448 512"><path d="M413.1 222.5l22.2 22.2c9.4 9.4 9.4 24.6 0 33.9L241 473c-9.4 9.4-24.6 9.4-33.9 0L12.7 278.6c-9.4-9.4-9.4-24.6 0-33.9l22.2-22.2c9.5-9.5 25-9.3 34.3.4L184 343.4V56c0-13.3 10.7-24 24-24h32c13.3 0 24 10.7 24 24v287.4l114.8-120.5c9.3-9.8 24.8-10 34.3-.4z"/></symbol>
@@ -410,34 +609,29 @@ h1,h2,h3{margin:0}
   </div>
 
   <div class="wrap hero-inner">
-    <div class="hero-title-box"><h1>২ পিস ও ৩ পিস বেবি ফার<br>নিউবর্ন কম্বল কম্বো</h1></div>
-    <h2>আপনার বাচ্চার জন্য এই কম্বল কম্বো <br>প্যাকটি কেনা কেন এত জরুরী?</h2>
+    <div class="hero-title-box"><h1><img class="offer-badge" src="https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/sp-offer-badge.webp" alt="Special Offer"><span class="h1-text"><span id="h1Pcs"></span> বেবি&nbsp;ফার<br>নিউবর্ন ব্ল্যাঙ্কেট কম্বো!!!</span></h1></div>
+    <h2>আপনার বাচ্চার জন্য এই ব্ল্যাঙ্কেট কম্বো <br>প্যাকগুলো কেনা কেন এত জরুরী?</h2>
     <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/KbMDpQ9RClQ?autoplay=1&mute=1&loop=1&playlist=KbMDpQ9RClQ&playsinline=1&rel=0" title="Baby Blanket Combo" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
-    </div>
-
-    <div class="offers">
-      <div class="offers-grid">
-        <div class="offer-card pkg-card">
-          <div class="offer-badge-top">২ পিস কম্বো</div>
-          <div class="card-body">
-            <div class="regular-price-label">রেগুলার প্রাইস</div>
-            <div class="old-price">১২০০৳</div>
-            <div class="offer-desc">২ পিস কম্বো প্যাকটি পাচ্ছেন<br>মাত্র <span class="new-price">৬৯০ টাকায়!</span></div>
-            <button type="button" class="pick-btn" data-pkg="2"><svg class="icon"><use href="#i-cart"/></svg>২ পিস কম্বো নিন</button>
+      <video id="heroVideo" data-src="https://video.biddabariit.com/hls/Prodhan_video/baby-blankets/master.m3u8" autoplay muted loop playsinline preload="auto"></video>
+      <button type="button" class="snd-btn" id="sndBtn" aria-label="সাউন্ড চালু করুন"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.8 8.8 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a9 9 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg><span>সাউন্ড চালু করুন</span></button>
+      <div class="vc" id="vc">
+        <input type="range" class="vc-seek" id="vcSeek" min="0" max="1000" step="1" value="0" aria-label="ভিডিওর সময়">
+        <div class="vc-row">
+          <button type="button" class="vc-btn" id="vcPlay" aria-label="প্লে/পজ"></button>
+          <span class="vc-time" id="vcTime">0:00 / 0:00</span>
+          <span class="vc-sp"></span>
+          <div class="vol-pill" id="volPill">
+            <input type="range" class="vol-range" id="volRange" min="0" max="100" step="1" value="0" aria-label="ভলিউম">
+            <button type="button" class="vc-btn" id="volBtn" aria-label="সাউন্ড চালু/বন্ধ করুন"></button>
           </div>
-        </div>
-        <div class="offer-card pkg-card best">
-          <div class="best-ribbon">সেরা ভ্যালু</div>
-          <div class="offer-badge-top">৩ পিস কম্বো</div>
-          <div class="card-body">
-            <div class="regular-price-label">রেগুলার প্রাইস</div>
-            <div class="old-price">১৮০০৳</div>
-            <div class="offer-desc">৩ পিস কম্বো প্যাকটি পাচ্ছেন<br>মাত্র <span class="new-price">৯৯০ টাকায়!</span></div>
-            <button type="button" class="pick-btn" data-pkg="3"><svg class="icon"><use href="#i-cart"/></svg>৩ পিস কম্বো নিন</button>
-          </div>
+          <button type="button" class="vc-btn" id="vcFs" aria-label="ফুলস্ক্রিন"></button>
         </div>
       </div>
+    </div>
+    <div class="vol-note" id="volNote" hidden>ভলিউম কমাতে/বাড়াতে ফোনের সাইড ভলিউম বাটন ব্যবহার করুন</div>
+
+    <div class="offers">
+      <div class="offers-grid" id="offersGrid"><!-- JS: PRODUCTS.map() দিয়ে তৈরি হয় --></div>
       <div class="timer-wrap">
         <div class="timer-container">
           <span class="timer-label">অফারটি শেষ হতে বাকি আর মাত্র:</span>
@@ -466,13 +660,13 @@ h1,h2,h3{margin:0}
 <section class="sec">
   <div class="wrap">
     <div class="img-grid reveal sl" data-anim>
-      <img src="https://shop.prodhan.com/wp-content/uploads/2025/11/Combo-package-1024x1024.jpg" alt="Baby blanket combo 1" width="800" height="800" loading="lazy">
-      <img src="https://shop.prodhan.com/wp-content/uploads/2025/11/Combo-package-2-1024x1024.jpg" alt="Baby blanket combo 2" width="800" height="800" loading="lazy">
-      <img src="https://shop.prodhan.com/wp-content/uploads/2025/11/Combo-package-3-1024x1024.jpg" alt="Baby blanket combo 3" width="800" height="800" loading="lazy">
+      <img src="https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/Combo-package-1.webp" alt="Baby blanket combo 1" width="800" height="800" loading="lazy">
+      <img src="https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/Combo-package-2.webp" alt="Baby blanket combo 2" width="800" height="800" loading="lazy">
+      <img src="https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/Combo-package-3.webp" alt="Baby blanket combo 3" width="800" height="800" loading="lazy">
     </div>
-    <h2 class="sec-title">কেন এই কম্বলটি এত সফট?</h2>
+    <h2 class="sec-title">কেন এই ব্ল্যাঙ্কেটটি এত সফট?</h2>
     <div class="soft-box">
-      <p>এই বেবি ফার কম্বলটির কোমলতার গোপন রহস্য হলো এর 'আল্ট্রা-সফট মাইক্রোফাইবার ফার'। সাধারণ কাপড়ের তুলনায় এর তন্তুগুলো অনেক বেশি ঘন ও মসৃণ, যা শিশুর স্পর্শকাতর ত্বকে কোনো ইরিটেশন বা অস্বস্তি তৈরি করে না। এটি শিশুকে এমনভাবে আবৃত করে রাখে, যেন সে মায়ের কোলের উষ্ণ ও নিরাপদ স্পর্শে আছে।</p>
+      <p>এই বেবি ফার ব্ল্যাঙ্কেটটির কোমলতার গোপন রহস্য হলো এর 'আল্ট্রা-সফট মাইক্রোফাইবার ফার'। সাধারণ কাপড়ের তুলনায় এর তন্তুগুলো অনেক বেশি ঘন ও মসৃণ, যা শিশুর স্পর্শকাতর ত্বকে কোনো ইরিটেশন বা অস্বস্তি তৈরি করে না। এটি শিশুকে এমনভাবে আবৃত করে রাখে, যেন সে মায়ের কোলের উষ্ণ ও নিরাপদ স্পর্শে আছে।</p>
     </div>
   </div>
 </section>
@@ -481,13 +675,13 @@ h1,h2,h3{margin:0}
 <section class="sec" style="padding-top:10px">
   <div class="wrap">
     <div class="panel">
-      <h2 class="sec-head">অন্য সকল কম্বলের তুলনায় <br>এটি কেন আলাদা?</h2>
+      <h2 class="sec-head">অন্য সকল ব্ল্যাঙ্কেটের তুলনায় <br>এটি কেন আলাদা?</h2>
       <div class="split reveal fr" data-anim>
         <ul class="check-list">
-          <li><svg class="icon"><use href="#i-check"/></svg><span>সাধারণ কম্বল বা কাঁথা শিশু পা ছুড়লে শরীর থেকে সরে যায়, ফলে ঠান্ডা লাগার ঝুঁকি থাকে। কিন্তু এটি সাধারণ কোনো কম্বল নয়, এটি একটি 'নিরাপদ আস্তরণ' বা ওয়্যারবল ব্ল্যাংকেট</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span>এর হুড (টুপি) এবং বিভক্ত পায়ের ডিজাইন শিশুর মাথা থেকে পা পর্যন্ত পূর্ণ সুরক্ষা নিশ্চিত করে, যা সাধারণ চারকোনা কম্বলে সম্ভব নয়। এর প্যাডেড লেয়ার শিশুকে অতিরিক্ত ওম দেয় এবং 'Swaddle' বা মোড়ানো ডিজাইনের কারণে শিশু গর্ভের মতো নিরাপত্তা (Womb-like feeling) অনুভব করে, যা তাকে দীর্ঘক্ষণ শান্ত হয়ে ঘুমাতে সাহায্য করে।</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>সাধারণ ব্ল্যাঙ্কেট বা কাঁথা শিশু পা ছুড়লে শরীর থেকে সরে যায়, ফলে ঠান্ডা লাগার ঝুঁকি থাকে। কিন্তু এটি সাধারণ কোনো ব্ল্যাঙ্কেট নয়, এটি একটি 'নিরাপদ আস্তরণ' বা ওয়্যারবল ব্ল্যাংকেট</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span>এর হুড (টুপি) এবং বিভক্ত পায়ের ডিজাইন শিশুর মাথা থেকে পা পর্যন্ত পূর্ণ সুরক্ষা নিশ্চিত করে, যা সাধারণ চারকোনা ব্ল্যাঙ্কেটে সম্ভব নয়। এর প্যাডেড লেয়ার শিশুকে অতিরিক্ত ওম দেয় এবং 'Swaddle' বা মোড়ানো ডিজাইনের কারণে শিশু গর্ভের মতো নিরাপত্তা (Womb-like feeling) অনুভব করে, যা তাকে দীর্ঘক্ষণ শান্ত হয়ে ঘুমাতে সাহায্য করে।</span></li>
         </ul>
-        <img src="https://shop.prodhan.com/wp-content/uploads/2025/11/Combo-package-2-1024x1024.jpg" alt="" width="800" height="800" loading="lazy">
+        <img src="https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/Combo_Collection-2.webp" alt="" width="800" height="800" loading="lazy">
       </div>
       <div class="cta">
         <a class="btn btn-order anim-rubber" href="#checkout"><svg class="icon"><use href="#i-cart"/></svg>অর্ডার করতে চাই</a>
@@ -496,7 +690,7 @@ h1,h2,h3{margin:0}
           <a class="btn btn-wa" href="https://wa.link/jwi3gl" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a>
         </div>
       </div>
-      <div class="full-img"><img src="https://shop.prodhan.com/wp-content/uploads/2025/11/Combo-package-4-1024x1024.jpg" alt="" width="800" height="800" loading="lazy"></div>
+      <div class="full-img"><img src="https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/Combo_Collection.webp" alt="" width="800" height="800" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -508,7 +702,7 @@ h1,h2,h3{margin:0}
       <h2 class="sec-head">প্রোডাক্ট টি কি কি ম্যাটেরিয়াল দিয়ে তৈরি করা হয়েছে?</h2>
       <div class="panel-white panel">
         <ul class="check-list" style="margin:0">
-          <li><svg class="icon"><use href="#i-check"/></svg><span><b>বাইরের উপাদান:</b> এটি তৈরি হয়েছে 'সুপার সফট প্রিমিয়াম গ্রেড ফার' বা উচ্চ ঘনত্বের মাইক্রোফাইবার ম্যাটেরিয়াল দিয়ে। এটিই কম্বলটিকে অতুলনীয় কোমলতা এবং স্পর্শে স্বপ্নের মতো অনুভূতি দেয়।</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span><b>বাইরের উপাদান:</b> এটি তৈরি হয়েছে 'সুপার সফট প্রিমিয়াম গ্রেড ফার' বা উচ্চ ঘনত্বের মাইক্রোফাইবার ম্যাটেরিয়াল দিয়ে। এটিই ব্ল্যাঙ্কেটটিকে অতুলনীয় কোমলতা এবং স্পর্শে স্বপ্নের মতো অনুভূতি দেয়।</span></li>
           <li><svg class="icon"><use href="#i-check"/></svg><span><b>ভেতরের আস্তরণ</b> : উষ্ণতা ও আরামের জন্য ভেতরে ব্যবহার করা হয়েছে উচ্চ মানের প্যাডেড লাইনিং। এই প্যাডিং লেয়ারটি শিশুকে আলতো করে জড়িয়ে ধরে এবং ঠান্ডা থেকে সর্বোচ্চ সুরক্ষা নিশ্চিত করে।</span></li>
         </ul>
       </div>
@@ -551,14 +745,13 @@ h1,h2,h3{margin:0}
 
 <!-- ======================= ATTENTION BANNER ======================= -->
 <div class="wrap">
-  <div class="attention-banner">
-    <div class="icon-circle"><svg class="icon"><use href="#i-horn"/></svg></div>
-    <div class="banner-content">
-      <div class="banner-title">স্টক সীমিত! অফারটি লুফে নিন</div>
-      <div><span class="banner-price">২ পিস ৬৯০৳ &nbsp;|&nbsp; ৩ পিস ৯৯০৳</span></div>
-    </div>
-    <a href="#checkout" class="banner-btn">অর্ডার করুন <svg class="icon"><use href="#i-down"/></svg></a>
-  </div>
+  <section class="combo-pick" id="comboPick">
+    <div class="cp-tag"><i class="dot"></i>স্টক সীমিত! অফারটি লুফে নিন</div>
+    <h2 class="cp-title">আপনার পছন্দের প্যাকেজ বেছে নিন</h2>
+    <p class="cp-sub" id="cpSub">যেকোনো একটি সিলেক্ট করুন, তারপর নিচের ফর্মটি পূরণ করুন</p>
+    <div class="cp-grid" id="cpGrid"><!-- JS: PRODUCTS.map() দিয়ে তৈরি হয় --></div>
+    <a href="#checkout" class="cp-cta">অর্ডার করতে এগিয়ে যান <svg class="icon"><use href="#i-down"/></svg></a>
+  </section>
 
   <h2 class="co-title">অর্ডার করতে ফর্মটি পূরণ করতে হবে</h2>
 </div>
@@ -571,14 +764,6 @@ h1,h2,h3{margin:0}
       <!-- LEFT -->
       <div class="co-left">
         <div class="co-box">
-          <h3 class="co-h">📦 প্যাকেজ বেছে নিন</h3>
-          <div class="opt-row">
-            <label class="opt active-choice"><input type="radio" name="package" value="2" checked><span><b>২ পিস কম্বো</b><small>মাত্র <em>৬৯০৳</em> <s>১২০০৳</s></small></span></label>
-            <label class="opt"><input type="radio" name="package" value="3"><span><b>৩ পিস কম্বো</b><small>মাত্র <em>৯৯০৳</em> <s>১৮০০৳</s></small></span></label>
-          </div>
-        </div>
-
-        <div class="co-box">
           <h3 class="co-h">🚚 ডেলিভারি এলাকা বেছে নিন</h3>
           <div class="opt-row">
             <label class="opt active-choice"><input type="radio" name="shipping_location_choice" value="inside_dhaka" checked><span><b>ঢাকার ভিতরে</b><small>ডেলিভারি চার্জ: <em id="shIn">৳৬০</em></small></span></label>
@@ -589,21 +774,21 @@ h1,h2,h3{margin:0}
         <div class="field" id="f-name">
           <label for="name">আপনার নাম লিখুন <span>*</span></label>
           <input type="text" id="name" name="name" autocomplete="name" placeholder="আপনার সম্পূর্ণ নাম লিখুন">
-          <div class="msg">নাম লিখুন</div>
+          <div class="msg">আপনার সম্পূর্ণ নাম টি প্রয়োজন।</div>
         </div>
         <div class="field" id="f-phone">
           <label for="phone">আপনার ফোন নাম্বারটি লিখুন <span>*</span></label>
           <div class="phone-wrap">
             <div class="phone-pre"><i class="flag"></i>+88</div>
-            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="01XXXXXXXXX">
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" maxlength="11" placeholder="01XXXXXXXXX">
           </div>
           <div class="hint">১১ ডিজিটের নম্বর, যেমন 01712345678</div>
-          <div class="msg">সঠিক ১১ ডিজিটের মোবাইল নাম্বার দিন (যেমন: 01XXXXXXXXX)</div>
+          <div class="msg">আপনার সঠিক ১১ সংখ্যার ফোন নাম্বারটি প্রয়োজন (01XXXXXXXXX)।</div>
         </div>
         <div class="field" id="f-address">
           <label for="address">আপনার সম্পূর্ণ ঠিকানাটি লিখুন <span>*</span></label>
           <textarea id="address" name="address" rows="4" autocomplete="street-address" placeholder="বাসা/হোল্ডিং নম্বর, রোড, থানা, জেলা"></textarea>
-          <div class="msg">সম্পূর্ণ ঠিকানা লিখুন</div>
+          <div class="msg">আপনার সম্পূর্ণ ঠিকানাটি প্রয়োজন।</div>
         </div>
       </div>
 
@@ -612,22 +797,31 @@ h1,h2,h3{margin:0}
         <h3 class="co-h big">📋 অর্ডার সামারি</h3>
         <div class="sum-card">
           <div class="sum-head"><span>পণ্য</span><span>সাবটোটাল</span></div>
+          <div class="sum-empty" id="emptyCart" hidden role="status">
+            <p>আপনার কার্টে কোনো পণ্য যুক্ত করা হয়নি।</p>
+            <a href="#comboPick" class="sum-empty-link">পণ্য যুক্ত করুন</a>
+          </div>
+          <div id="sumFull">
           <div class="sum-item">
-            <img src="https://shop.prodhan.com/wp-content/uploads/2025/11/mkJphCzsOBlg4jh2tqCQW9MWx3l0uJeUxhJVJABd-300x300.webp" alt="" width="64" height="64">
+            <div class="sum-thumb">
+              <button type="button" class="rm-item" id="rmItem" aria-label="পণ্যটি সরিয়ে ফেলুন" title="পণ্যটি সরিয়ে ফেলুন">✕</button>
+              <img id="pImg" src="https://shop.prodhan.com/wp-content/uploads/2025/11/mkJphCzsOBlg4jh2tqCQW9MWx3l0uJeUxhJVJABd-300x300.webp" alt="" width="64" height="64">
+            </div>
             <div class="sum-info">
-              <div class="prod-name" id="pName">২ পিস বেবি ফার নিউবর্ন কম্বল কম্বো</div>
-              <div class="price-line"><del id="pDel">১,২০০.০০৳</del> <ins id="pIns">৬৯০.০০৳</ins></div>
+              <div class="prod-name" id="pName">৩ পিস বেবি ফার নিউবর্ন ব্ল্যাঙ্কেট কম্বো</div>
+              <div class="price-line"><del id="pDel">১,৫৫০.০০৳</del> <ins id="pIns">৭৯৯.০০৳</ins></div>
               <div class="qty">
                 <button type="button" id="qMinus" aria-label="কমান">−</button>
                 <input type="number" id="qty" value="1" min="1" step="1" autocomplete="off">
                 <button type="button" id="qPlus" aria-label="বাড়ান">+</button>
               </div>
             </div>
-            <div class="sum-line" id="sLine">৬৯০.০০৳</div>
+            <div class="sum-line" id="sLine">৭৯৯.০০৳</div>
           </div>
-          <div class="sum-row"><span>সাবটোটাল <small id="sName">২ পিস কম্বো</small> × <span id="sQty">1</span></span><b id="sSub">৬৯০.০০৳</b></div>
+          <div class="sum-row"><span>সাবটোটাল <small id="sName">৩ পিস কম্বো</small> × <span id="sQty">1</span></span><b id="sSub">৭৯৯.০০৳</b></div>
           <div class="sum-row"><span>ডেলিভারি <small id="sArea">(ঢাকার ভিতরে)</small></span><b id="sShip">৬০.০০৳</b></div>
-          <div class="sum-row total"><span>সর্বমোট</span><b id="sTotal">৭৫০.০০৳</b></div>
+          <div class="sum-row total"><span>সর্বমোট</span><b id="sTotal">৮৫৯.০০৳</b></div>
+          </div>
         </div>
 
         <div class="pay-card">
@@ -640,29 +834,156 @@ h1,h2,h3{margin:0}
     </div>
   </form>
 
-  <div class="success" id="success">
-    <h3>✅ আপনার অর্ডার সম্পন্ন হয়েছে!</h3>
-    <p id="successText" style="margin:0;font-size:18px"></p>
-  </div>
 </section>
 
 </main>
 
-<footer class="site-footer"><p>All rights reserved</p></footer>
+<div class="sticky-cta" id="stickyCta"><button type="button" class="sticky-order" id="stickyOrder">অর্ডার করুন</button></div>
+
+<!-- অর্ডার সম্পন্ন পপআপ -->
+<div class="od-overlay" id="orderDoneOverlay" role="dialog" aria-modal="true" aria-labelledby="odTitle" aria-live="polite">
+  <div class="od-modal">
+    <button type="button" class="od-close" id="odClose" aria-label="বন্ধ করুন">×</button>
+    <div class="od-check" aria-hidden="true">
+      <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle class="od-ring" cx="26" cy="26" r="23"></circle><path class="od-tick" d="M15 27l8 8 14-16"></path></svg>
+    </div>
+    <h3 id="odTitle" class="od-title">অর্ডার সম্পন্ন হয়েছে!</h3>
+    <p class="od-sub">ধন্যবাদ! আপনার অর্ডারটি গৃহীত হয়েছে</p>
+    <div class="receipt-header"><div class="receipt-order-id" id="receiptOrderId"></div></div>
+    <div class="receipt-details" id="receiptCustomerInfo"></div>
+    <div class="receipt-details" id="receiptItemsInfo"></div>
+    <div class="od-total"><span>সর্বমোট বিল:</span><span id="receiptGrandTotal"></span></div>
+    <p class="od-note">আমাদের প্রতিনিধি শীঘ্রই আপনার মোবাইল নম্বরে কল করে অর্ডার ভেরিফাই করে ডেলিভারির জন্য পাঠিয়ে দেবেন।</p>
+    <button type="button" id="newOrderBtn" class="od-btn">আরেকটি অর্ডার করুন</button>
+  </div>
+</div>
+
+<footer class="site-footer"><p>Copyright © 2026 <a href="https://www.prodhan.com" target="_blank" rel="noopener">Prodhan</a>. All rights reserved</p></footer>
 
 <script>
-const CONFIG = {
-  // ⚠ ৩ পিস কম্বোর দাম ও SKU আপনার আসল দাম দিয়ে বদলান
-  PACKAGES:{
-    2:{label:'২ পিস কম্বো',name:'২ পিস বেবি ফার নিউবর্ন কম্বল কম্বো',price:690,regular:1200,sku:'7001'},
-    3:{label:'৩ পিস কম্বো',name:'৩ পিস বেবি ফার নিউবর্ন কম্বল কম্বো',price:990,regular:1800,sku:'7002'}
+/* =====================================================================
+   পণ্যের সব তথ্য এই একটা অ্যারেতে। দাম/SKU/নাম বদলাতে শুধু এখানে বদলান —
+   হিরোর অফার কার্ড, প্যাকেজ সিলেক্টর, চেকআউট সামারি ও রসিদ সব এখান থেকে map() হয়ে তৈরি হয়।
+   regular = আগের দাম, price = ডিসকাউন্টের পর দাম
+   ===================================================================== */
+const PRODUCTS = [
+  {
+    id: 1, pieces: 1,
+    label: '১ পিস', title: '১ পিস সিঙ্গেল',
+    name: '১ পিস বেবি ফার নিউবর্ন ব্ল্যাঙ্কেট',
+    chip: 'শুধু একটি ব্ল্যাঙ্কেট',
+    regular: 900, price: 299, sku: 'BWB-034',
+    image: 'https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/1pcs_combo.webp',
+    showInOffers: false   // হিরোর অফার কার্ডে দেখাবে কিনা
   },
+  {
+    id: 2, pieces: 2,
+    label: '২ পিস কম্বো', title: '২ পিস কম্বো',
+    name: '২ পিস বেবি ফার নিউবর্ন ব্ল্যাঙ্কেট কম্বো',
+    regular: 1250, price: 550, sku: 'BWB-035',
+    image: 'https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/2pcs_combo.webp',
+    showInOffers: true,
+    bestIf3Hidden: true   // ৩ পিস লুকালে এটায় "সেরা ভ্যালু" ব্যাজ দেখাবে
+  },
+  {
+    id: 3, pieces: 3,
+    label: '৩ পিস কম্বো', title: '৩ পিস কম্বো',
+    name: '৩ পিস বেবি ফার নিউবর্ন ব্ল্যাঙ্কেট কম্বো',
+    regular: 1550, price: 799, sku: 'BWB-036',
+    image: 'https://storage.biddabari.online/biddabari-bucket/uploads/all/prodhan_asset/baby-blanket-asset/3pcs_combo.webp',
+    showInOffers: true,
+    best: true,           // "সেরা ভ্যালু"
+    stockToggle: true,    // SHOW_3_PIECE দিয়ে দেখানো/লুকানো যায়
+    isDefault: true       // পেজ খুললে এটা সিলেক্ট থাকবে
+  }
+];
+
+const CONFIG = {
+  // ✅ ৩ পিস কম্বোর স্টক শেষ হলে নিচের true কে false করে দিন (আবার স্টক এলে true)।
+  // false করলে ৩ পিসের কার্ড, বাটন ও অর্ডার অপশন সব একসাথে লুকিয়ে যাবে — আর কিছু বদলাতে হবে না।
+  SHOW_3_PIECE: true,
+  PACKAGES: Object.fromEntries(PRODUCTS.map(p => [p.id, p])),   // id দিয়ে খোঁজার জন্য (PRODUCTS থেকে তৈরি)
   SHIPPING_INSIDE_DHAKA: 60,
   SHIPPING_OUTSIDE_DHAKA: 110,  // ⚠ আপনার WooCommerce এ "ঢাকার বাহিরে" যা সেট ছিল সেটা বসান
   ORDER_ENDPOINT: '',
   WHATSAPP_NUMBER: '8809643330000',
   FB_PIXEL_ID: '872917998740717'
 };
+
+/* ---------- PRODUCTS.map() → হিরোর অফার কার্ড ও প্যাকেজ সিলেক্টর ---------- */
+(function(){
+  const bn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
+  const save = p => p.regular - p.price;
+  const perPiece = p => Math.round(p.price / p.pieces);
+  const tag3 = p => p.stockToggle ? ' data-3pc' : '';
+
+  // হিরোর অফার কার্ড
+  document.getElementById('offersGrid').innerHTML = PRODUCTS.filter(p => p.showInOffers).map(p => `
+        <div class="offer-card pkg-card${p.best ? ' best' : ''}"${tag3(p)}>
+          ${p.best ? '<div class="best-ribbon">সেরা ভ্যালু</div>' : ''}
+          <div class="offer-badge-top">${p.label}</div>
+          <div class="card-body">
+            <div class="regular-price-label">রেগুলার প্রাইস</div>
+            <div class="old-price">${bn(p.regular)}৳</div>
+            <div class="offer-desc">${p.label} প্যাকটি পাচ্ছেন<br>মাত্র <span class="new-price">${bn(p.price)} টাকায়!</span></div>
+            <button type="button" class="pick-btn" data-pkg="${p.id}"><svg class="icon"><use href="#i-cart"/></svg>${p.label} নিন</button>
+          </div>
+        </div>`).join('');
+
+  // প্যাকেজ সিলেক্টর কার্ড
+  document.getElementById('cpGrid').innerHTML = PRODUCTS.map(p => `
+      <label class="cb-card${p.isDefault ? ' on' : ''}"${tag3(p)}>
+        <input type="radio" name="package" value="${p.id}"${p.isDefault ? ' checked' : ''}>
+        <span class="cb-radio"><svg viewBox="0 0 512 512"><use href="#i-check"/></svg></span>
+        <img class="cb-img" src="${p.image}" alt="" width="78" height="78" loading="lazy">
+        <div class="cb-info">
+          <div class="cb-title">${p.title}${p.best ? ' <span class="cb-best">সেরা ভ্যালু</span>' : ''}${p.bestIf3Hidden ? ' <span class="cb-best" id="flag2" hidden>সেরা ভ্যালু</span>' : ''}</div>
+          <span class="cb-chip">${p.chip || 'প্রতি পিস মাত্র ' + bn(perPiece(p)) + '৳'}</span>
+          <div class="cb-q"><button type="button" data-d="-" aria-label="কমান">−</button><span class="cb-qv">১</span><button type="button" data-d="+" aria-label="বাড়ান">+</button></div>
+        </div>
+        <div class="cb-right">
+          <span class="cb-plabel">দাম</span>
+          <span class="cb-pnow">৳${bn(p.price)}</span>
+          <span class="cb-pold">৳${bn(p.regular)}</span>
+          <span class="cb-psave">সাশ্রয় ${bn(save(p))}৳</span>
+        </div>
+      </label>`).join('');
+})();
+
+/* ---------- ৩ পিস কম্বো দেখানো / লুকানো ---------- */
+(function(){
+  const on=CONFIG.SHOW_3_PIECE;
+  if(!on){
+    document.querySelectorAll('[data-3pc]').forEach(el=>{el.hidden=true});
+    const r3=document.querySelector('input[name=package][value="3"]');if(r3){r3.checked=false;r3.disabled=true}
+    const r2=document.querySelector('input[name=package][value="2"]');if(r2&&!document.querySelector('input[name=package]:checked'))r2.checked=true;
+    const og=document.getElementById('offersGrid');if(og)og.classList.add('single');
+  }
+  const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+  const h=document.getElementById('h1Pcs');
+  if(h)h.textContent=PRODUCTS.filter(p=>p.showInOffers&&(on||!p.stockToggle)).map(p=>bn(p.pieces)+' পিস').join(' ও ');
+  const f2=document.getElementById('flag2');if(f2)f2.hidden=on;
+  const cg=document.getElementById('cpGrid');if(cg)cg.dataset.n=cg.querySelectorAll('.cb-card:not([hidden])').length;
+})();
+
+/* ---------- Hero ভিডিও (HLS) ---------- */
+(function(){
+  const v=document.getElementById('heroVideo');if(!v)return;
+  const SRC=v.dataset.src;
+  function play(){const r=v.play();if(r&&r.catch)r.catch(()=>{})}
+  if(v.canPlayType('application/vnd.apple.mpegurl')){
+    v.src=SRC;v.addEventListener('loadedmetadata',play,{once:true});
+  }else{
+    const sc=document.createElement('script');
+    sc.src='https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js';
+    sc.onload=()=>{
+      if(window.Hls&&Hls.isSupported()){
+        const h=new Hls();h.loadSource(SRC);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,play);
+      }else{v.src=SRC}
+    };
+    document.head.appendChild(sc);
+  }
+})();
 
 /* ---------- Hero: ঝরে পড়া ধোঁয়া ---------- */
 (function(){
@@ -724,13 +1045,13 @@ const CONFIG = {
 /* ---------- Facebook Pixel ---------- */
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init',CONFIG.FB_PIXEL_ID);fbq('track','PageView');
-fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],currency:'BDT',value:CONFIG.PACKAGES[2].price,content_type:'product'});
+fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],currency:'BDT',value:CONFIG.PACKAGES[CONFIG.SHOW_3_PIECE?3:2].price,content_type:'product'});
 
 /* ---------- Countdown ---------- */
 (function(){
   const hourBox=document.getElementById('hour-box'),hourColon=document.getElementById('hour-colon');
   const hoursEl=document.getElementById('hours'),minEl=document.getElementById('minutes'),secEl=document.getElementById('seconds');
-  const KEY='user_unique_combo_offer_v4';
+  const KEY='user_unique_combo_offer_v5';
   function flip(el,v){
     if(el.innerText!==v){
       el.classList.remove('flip-animate');void el.offsetWidth;el.classList.add('flip-animate');
@@ -741,7 +1062,7 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
     let stored=null;try{stored=parseInt(localStorage.getItem(KEY),10)}catch(e){}
     const now=Date.now();
     if(stored&&stored>now)return stored;
-    const min=3600000,max=7200000;
+    const min=43200999,max=43200999; // ১২ ঘণ্টা থেকে শুরু
     const end=now+Math.floor(Math.random()*(max-min+1))+min;
     try{localStorage.setItem(KEY,end)}catch(e){}
     return end;
@@ -757,6 +1078,130 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
     flip(minEl,p(m));flip(secEl,p(s));
   }
   setInterval(tick,1000);tick();
+})();
+
+/* ---------- ভিডিও কাস্টম কন্ট্রোল (প্লে/পজ, সময়, ভলিউম স্লাইডার, ফুলস্ক্রিন) ---------- */
+(function(){
+  const $=id=>document.getElementById(id);
+  const v=$('heroVideo'),box=v&&v.closest('.video-box'),rg=$('volRange'),vbtn=$('volBtn'),pbtn=$('vcPlay'),fbtn=$('vcFs'),seek=$('vcSeek'),tm=$('vcTime'),note=$('volNote');
+  if(!v||!rg)return;
+  const I=p=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+p+'"/></svg>';
+  const ICON={
+    play:I('M8 5v14l11-7z'),
+    pause:I('M6 5h4v14H6zM14 5h4v14h-4z'),
+    off:I('M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.8 8.8 0 0 0 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a9 9 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z'),
+    low:I('M18.5 12A4.5 4.5 0 0 0 16 8v8a4.5 4.5 0 0 0 2.5-4zM5 9v6h4l5 5V4L9 9H5z'),
+    high:I('M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1c2.9.9 5 3.5 5 6.7s-2.1 5.8-5 6.7v2.1c4-.9 7-4.5 7-8.8s-3-7.9-7-8.8z'),
+    fs:I('M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z'),
+    fsx:I('M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z')
+  };
+  const play=()=>{const p=v.play();p&&p.catch&&p.catch(()=>{})};
+
+  /* প্লে / পজ */
+  function paintPlay(){pbtn.innerHTML=v.paused?ICON.play:ICON.pause}
+  pbtn.addEventListener('click',()=>{v.paused?play():v.pause()});
+  v.addEventListener('click',()=>{v.paused?play():v.pause()});
+  v.addEventListener('play',paintPlay);v.addEventListener('pause',paintPlay);paintPlay();
+
+  /* সময় + সিক বার */
+  const fmt=t=>{if(!isFinite(t))return'0:00';t=Math.floor(t);const m=Math.floor(t/60),s=t%60;return m+':'+(s<10?'0':'')+s};
+  let seeking=false;
+  function paintTime(){
+    const d=v.duration,c=v.currentTime||0;
+    tm.textContent=fmt(c)+' / '+fmt(d);
+    if(!seeking&&isFinite(d)&&d>0){const val=Math.round(c/d*1000);seek.value=val;seek.style.setProperty('--p',(val/10)+'%')}
+  }
+  v.addEventListener('timeupdate',paintTime);v.addEventListener('loadedmetadata',paintTime);v.addEventListener('durationchange',paintTime);
+  seek.addEventListener('input',()=>{
+    seeking=true;seek.style.setProperty('--p',(seek.value/10)+'%');
+    if(isFinite(v.duration))v.currentTime=seek.value/1000*v.duration;
+  });
+  seek.addEventListener('change',()=>{seeking=false;paintTime()});
+  paintTime();
+
+  /* ভলিউম স্লাইডার */
+  // আইফোন/আইপ্যাডে ব্রাউজার ভলিউম বদলাতে দেয় না (শুধু মিউট/আনমিউট) — সেটা ধরা
+  let canSet=true;
+  try{const o=v.volume;v.volume=.5;canSet=Math.abs(v.volume-.5)<.01;v.volume=o}catch(e){canSet=false}
+  if(!canSet&&note)note.hidden=false;
+  let last=100;
+  function paintVol(){
+    const val=(v.muted||v.volume===0)?0:Math.round(v.volume*100);
+    rg.value=val;rg.style.setProperty('--p',val+'%');
+    vbtn.innerHTML=val===0?ICON.off:(val<50?ICON.low:ICON.high);
+    if(val>0)last=val;
+  }
+  rg.addEventListener('input',()=>{
+    const val=parseInt(rg.value,10)||0;
+    if(val===0){v.muted=true}
+    else{v.muted=false;if(canSet)v.volume=val/100}
+    paintVol();
+    if(val>0&&v.paused)play();
+  });
+  vbtn.addEventListener('click',()=>{
+    if(v.muted||v.volume===0){v.muted=false;if(canSet&&v.volume===0)v.volume=Math.max(last,30)/100;play()}
+    else v.muted=true;
+    paintVol();
+  });
+  v.addEventListener('volumechange',paintVol);
+  paintVol();
+
+  /* ফুলস্ক্রিন (কাস্টম কন্ট্রোলসহ বক্স; আইফোনে ভিডিও নিজে) */
+  const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
+  function paintFs(){fbtn.innerHTML=fsEl()?ICON.fsx:ICON.fs}
+  fbtn.addEventListener('click',()=>{
+    if(fsEl()){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
+    else if(box.requestFullscreen)box.requestFullscreen();
+    else if(box.webkitRequestFullscreen)box.webkitRequestFullscreen();
+    else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();
+  });
+  document.addEventListener('fullscreenchange',paintFs);document.addEventListener('webkitfullscreenchange',paintFs);paintFs();
+
+  /* চলাকালীন কিছুক্ষণ পর কন্ট্রোল বার লুকায়, ছুঁলে/নাড়ালে আবার আসে */
+  let t;
+  function wake(){box.classList.remove('hide');clearTimeout(t);if(!v.paused)t=setTimeout(()=>box.classList.add('hide'),3000)}
+  ['mousemove','touchstart','pointerdown','click','keydown'].forEach(e=>box.addEventListener(e,wake,{passive:true}));
+  v.addEventListener('play',wake);v.addEventListener('pause',wake);
+  wake();
+})();
+
+/* ---------- ভিডিও: সাউন্ডসহ অটোপ্লে চেষ্টা; ব্রাউজার আটকালে মিউটে চলে, প্রথম ট্যাপ/ক্লিকেই সাউন্ড চালু ---------- */
+(function(){
+  const v=document.getElementById('heroVideo');if(!v)return;
+  let done=false;
+  function unmute(){
+    if(done)return;done=true;
+    ['click','touchend','keydown'].forEach(e=>document.removeEventListener(e,onGesture,true));
+    v.muted=false;
+    try{v.volume=1}catch(e){}
+    const p=v.play();p&&p.catch&&p.catch(()=>{});
+  }
+  function onGesture(e){
+    if(e.target&&e.target.closest&&e.target.closest('.vc'))return; // কন্ট্রোল বারের নিজস্ব বাটন নিজে সামলাবে
+    unmute();
+  }
+  function listen(){['click','touchend','keydown'].forEach(e=>document.addEventListener(e,onGesture,true))}
+  function tryUnmutedAutoplay(){
+    v.muted=false;
+    try{v.volume=1}catch(e){}
+    const p=v.play();
+    if(p&&p.then){
+      p.then(()=>{done=true}).catch(()=>{
+        // ব্রাউজার সাউন্ডসহ অটোপ্লে আটকেছে: মিউটে চালাও, প্রথম ইন্টারঅ্যাকশনে সাউন্ড অন
+        v.muted=true;
+        const q=v.play();q&&q.catch&&q.catch(()=>{});
+        listen();
+      });
+    }
+  }
+  const sb=document.getElementById('sndBtn');
+  if(sb){
+    const sync=()=>{sb.hidden=!(v.muted||v.volume===0)};
+    v.addEventListener('volumechange',sync);sync();
+    sb.addEventListener('click',e=>{e.stopPropagation();unmute();v.muted=false;if(v.volume===0){try{v.volume=1}catch(x){}}sync()});
+  }
+  if(v.readyState>=2)tryUnmutedAutoplay();
+  else v.addEventListener('loadeddata',tryUnmutedAutoplay,{once:true});
 })();
 
 /* ---------- Scroll reveal ---------- */
@@ -775,16 +1220,21 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
   const money=n=>toBn(n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}))+'৳';
   const qtyEl=$('qty');
   let started=false;
+  let removed=false; // true হলে কার্ট খালি
 
   function area(){return document.querySelector('input[name=shipping_location_choice]:checked').value}
   function shipFee(){return area()==='inside_dhaka'?CONFIG.SHIPPING_INSIDE_DHAKA:CONFIG.SHIPPING_OUTSIDE_DHAKA}
-  function pkg(){return CONFIG.PACKAGES[document.querySelector('input[name=package]:checked').value]}
+  function pkg(){const c=document.querySelector('input[name=package]:checked');return CONFIG.PACKAGES[(c&&(c.value!=='3'||CONFIG.SHOW_3_PIECE))?c.value:(CONFIG.SHOW_3_PIECE?3:2)]}
   function qty(){let q=parseInt(qtyEl.value,10);return (isNaN(q)||q<1)?1:q}
 
   function render(){
     const P=pkg(),q=qty(),sub=q*P.price,ship=shipFee();
-    $('pName').textContent=P.name;$('pDel').textContent=money(P.regular);$('pIns').textContent=money(P.price);
+    $('pImg').src=P.image;$('pName').textContent=P.name;$('pDel').textContent=money(P.regular);$('pIns').textContent=money(P.price);
     $('sName').textContent=P.label;
+    document.querySelectorAll('.cb-card').forEach(c=>c.classList.toggle('on',!removed&&c.querySelector('input').checked));
+    $('sumFull').hidden=removed;$('emptyCart').hidden=!removed;
+    const cp=$('cbPick');if(cp)cp.textContent=P.label;
+    document.querySelectorAll('.cb-card').forEach(c=>{const v=c.querySelector('.cb-qv');if(v)v.textContent=toBn((!removed&&c.querySelector('input').checked)?q:1)});
     $('sArea').textContent=area()==='inside_dhaka'?'(ঢাকার ভিতরে)':'(ঢাকার বাহিরে)';
     $('shIn').textContent='৳'+toBn(CONFIG.SHIPPING_INSIDE_DHAKA);$('shOut').textContent='৳'+toBn(CONFIG.SHIPPING_OUTSIDE_DHAKA);
     $('sQty').textContent=toBn(q);
@@ -792,12 +1242,24 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
     $('sSub').textContent=money(sub);
     $('sShip').textContent=money(ship);
     $('sTotal').textContent=money(sub+ship);
-    const pb=$('placeOrder');if(!pb.disabled)pb.innerHTML='<svg class="icon" style="margin-right:8px;vertical-align:-2px"><use href="#i-cart"/></svg>অর্ডার করুন ৳ '+toBn(sub+ship);
+    const pb=$('placeOrder');
+    if(removed){pb.disabled=false;pb.classList.remove('is-empty');pb.textContent='পণ্য যুক্ত করুন'}
+    else{
+      pb.classList.remove('is-empty');
+      if(pb.dataset.busy!=='1'){pb.disabled=false;pb.innerHTML='<svg class="icon" style="margin-right:8px;vertical-align:-2px"><use href="#i-cart"/></svg>অর্ডার করুন ৳ '+toBn(sub+ship)}
+    }
   }
   $('qMinus').onclick=()=>{qtyEl.value=Math.max(1,qty()-1);render()};
   $('qPlus').onclick=()=>{qtyEl.value=qty()+1;render()};
+  $('rmItem').onclick=()=>{removed=true;render()};
   qtyEl.addEventListener('input',render);
   qtyEl.addEventListener('change',()=>{qtyEl.value=qty();render()});
+  document.querySelectorAll('.cb-q button').forEach(bt=>bt.addEventListener('click',e=>{
+    e.preventDefault();e.stopPropagation();
+    const r=bt.closest('.cb-card').querySelector('input');
+    if(!r.checked){r.checked=true;r.dispatchEvent(new Event('change'));qtyEl.value=1}
+    removed=false;qtyEl.value=Math.max(1,qty()+(bt.dataset.d==='+'?1:-1));render();
+  }));
 
   document.querySelectorAll('.opt input').forEach(r=>{
     r.addEventListener('change',()=>{
@@ -805,6 +1267,9 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
       render();
     });
   });
+  document.querySelectorAll('.cb-card input').forEach(r=>r.addEventListener('change',()=>{removed=false;render()}));
+  // আগে থেকেই সিলেক্ট করা কার্ডে ক্লিক করলেও পণ্য আবার যুক্ত হবে
+  document.querySelectorAll('.cb-card').forEach(c=>c.addEventListener('click',()=>{if(removed){removed=false;render()}}));
   document.querySelectorAll('.pick-btn').forEach(b=>{
     b.addEventListener('click',()=>{
       const r=document.querySelector('input[name=package][value="'+b.dataset.pkg+'"]');
@@ -820,16 +1285,32 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
 
   function setErr(id,bad){$(id).classList.toggle('err',bad);return bad}
 
+  // ফোন: শুধু ডিজিট, 880 → 0, সর্বোচ্চ ১১ ডিজিট
+  $('phone').addEventListener('input',function(){
+    let v=toEn(this.value).replace(/\D/g,'');
+    if(v.startsWith('880'))v='0'+v.slice(3);
+    this.value=v.slice(0,11);
+  });
+  // ইনপুট বদলালেই ওই ফিল্ডের এরর মুছে যাবে
+  [['name','f-name'],['phone','f-phone'],['address','f-address']].forEach(([i,f])=>{
+    $(i).addEventListener('input',()=>$(f).classList.remove('err'));
+  });
+
   $('orderForm').addEventListener('submit',async e=>{
     e.preventDefault();
+    if(removed){const c=document.getElementById('comboPick')||document.getElementById('emptyCart');c.scrollIntoView({behavior:'smooth',block:'start'});return}
     const name=$('name').value.trim();
-    const phone=toEn($('phone').value.replace(/[\s\-+]/g,'')).replace(/^88/,'');
+    const phone=$('phone').value.trim();
     const address=$('address').value.trim();
     let bad=false;
-    bad=setErr('f-name',name.length<2)||bad;
+    bad=setErr('f-name',!name)||bad;
     bad=setErr('f-phone',!/^01[3-9]\d{8}$/.test(phone))||bad;
-    bad=setErr('f-address',address.length<5)||bad;
-    if(bad){const f=document.querySelector('.field.err input,.field.err textarea');f&&f.focus();return}
+    bad=setErr('f-address',!address)||bad;
+    if(bad){
+      const f=document.querySelector('.field.err input,.field.err textarea');
+      if(f){f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>f.focus({preventScroll:true}),400)}
+      return;
+    }
 
     const P=pkg(),q=qty(),sub=q*P.price,ship=shipFee(),total=sub+ship;
     const order={
@@ -839,28 +1320,65 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
       name,phone,address,payment:'Cash on delivery',
       page:location.href,time:new Date().toISOString()
     };
-    const btn=$('placeOrder');btn.disabled=true;btn.textContent='Processing...';
+    const btn=$('placeOrder');btn.dataset.busy='1';btn.disabled=true;btn.textContent='Processing...';
 
     try{
       if(CONFIG.ORDER_ENDPOINT){
         const r=await fetch(CONFIG.ORDER_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(order)});
         if(!r.ok)throw new Error('HTTP '+r.status);
-      }else{
-        const msg=`নতুন অর্ডার%0A${encodeURIComponent(order.product)}%0Aপরিমাণ: ${q}%0Aএলাকা: ${encodeURIComponent(order.area)}%0Aমোট: ${total}৳%0Aনাম: ${encodeURIComponent(name)}%0Aফোন: ${phone}%0Aঠিকানা: ${encodeURIComponent(address)}`;
-        window.open(`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${msg}`,'_blank');
       }
       fbq('track','Purchase',{content_ids:['89'],content_type:'product',value:total,currency:'BDT',num_items:q});
-      $('orderForm').style.display='none';
-      $('successText').textContent=`ধন্যবাদ ${name}! আপনার অর্ডারটি গ্রহণ করা হয়েছে। মোট ${money(total)} (ক্যাশ অন ডেলিভারি)। শীঘ্রই আমাদের প্রতিনিধি ${phone} নাম্বারে কল করবেন।`;
-      $('success').style.display='block';
-      $('success').scrollIntoView({behavior:'smooth',block:'center'});
+      showReceipt(order,P,q,sub,ship,total);
+      resetAfterOrder();
     }catch(err){
       alert('অর্ডার পাঠাতে সমস্যা হয়েছে, আবার চেষ্টা করুন অথবা 09643330000 নাম্বারে কল করুন।');
-      btn.disabled=false;render();
+      btn.dataset.busy='';btn.disabled=false;render();
     }
   });
 
+  /* ---------- অর্ডার সম্পন্ন পপআপ ও রসিদ ---------- */
+  const od=$('orderDoneOverlay');
+  const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  const tk=n=>'৳ '+toBn(Number(n).toLocaleString('en-US'));
+  function odOpen(){od.classList.add('open');document.body.style.overflow='hidden';od.querySelector('.od-modal').scrollTop=0;$('odClose').focus({preventScroll:true})}
+  function odClose(){od.classList.remove('open');document.body.style.overflow=''}
+  function showReceipt(order,P,q,sub,ship,total){
+    const inside=area()==='inside_dhaka';
+    const zone=inside?'ঢাকার ভেতরে (২৪–৪৮ ঘণ্টা)':'ঢাকার বাইরে (২–৩ দিন)';
+    $('receiptOrderId').textContent='Order #PRD-'+new Date().getFullYear()+'-'+Math.floor(1000+Math.random()*9000);
+    $('receiptCustomerInfo').innerHTML=
+      '<div><strong>গ্রাহক:</strong> '+esc(order.name)+' ('+esc(order.phone)+')</div>'+
+      '<div><strong>ঠিকানা:</strong> '+esc(order.address)+'</div>'+
+      '<div><strong>ডেলিভারি সময়:</strong> '+esc(zone)+'</div>'+
+      '<div><strong>পেমেন্ট মাধ্যম:</strong> ক্যাশ অন ডেলিভারি</div>';
+    $('receiptItemsInfo').innerHTML=
+      '<div>• '+esc(P.name)+' ['+esc(P.sku)+'] × '+toBn(q)+' = <strong>'+tk(sub)+'</strong></div>'+
+      '<div>• ডেলিভারি চার্জ: <strong>'+tk(ship)+'</strong></div>';
+    $('receiptGrandTotal').textContent=tk(total);
+    odOpen();
+  }
+  function resetAfterOrder(){
+    const f=$('orderForm');f.reset();
+    f.querySelectorAll('.field.err').forEach(x=>x.classList.remove('err'));
+    document.querySelectorAll('.opt').forEach(o=>o.classList.toggle('active-choice',o.querySelector('input').checked));
+    removed=false;started=false;
+    const b=$('placeOrder');b.dataset.busy='';b.disabled=false;
+    render();
+  }
+  $('odClose').addEventListener('click',odClose);
+  od.addEventListener('click',e=>{if(e.target===od)odClose()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&od.classList.contains('open'))odClose()});
+  $('newOrderBtn').addEventListener('click',()=>{odClose();const c=$('comboPick');c&&c.scrollIntoView({behavior:'smooth',block:'start'})});
+
   render();
+
+  /* মোবাইলের সবসময়-দেখানো বাটন: ফর্মের অর্ডার বাটনের লেখা/দামের সাথে সিঙ্ক, ক্লিকে অর্ডার */
+  const pbtn=$('placeOrder'),sBtn=$('stickyOrder'),sBar=$('stickyCta'),oForm=$('orderForm');
+  function syncSticky(){sBtn.innerHTML=pbtn.innerHTML;sBtn.disabled=pbtn.disabled;sBtn.classList.toggle('is-empty',pbtn.classList.contains('is-empty'));sBar.hidden=oForm.style.display==='none'}
+  new MutationObserver(syncSticky).observe(pbtn,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:['disabled','class']});
+  new MutationObserver(syncSticky).observe(oForm,{attributes:true,attributeFilter:['style']});
+  sBtn.addEventListener('click',()=>{if(!pbtn.disabled)pbtn.click()});
+  syncSticky();
 })();
 </script>
 </body>
