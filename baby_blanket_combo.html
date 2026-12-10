@@ -54,7 +54,7 @@ h1,h2,h3{margin:0}
 .site-header{background:#fff;border-bottom:1px solid #eee}
 .site-header .wrap{padding:14px 15px;display:flex;align-items:center}
 .site-title{font-weight:700;font-size:22px;color:#cc3366}
-.site-footer{background:#fff;border-top:1px solid #eee;text-align:center;padding:22px 15px;color:#666;font-size:14px}
+.site-footer{background:#212129;border-top:1px solid #2f2f3a;text-align:center;padding:22px 15px;color:#b6b6c2;font-size:14px}
 .site-footer a{color:var(--primary);font-weight:700;text-decoration:none}
 .site-footer a:hover{text-decoration:underline}
 .site-footer p{margin:0}
@@ -574,6 +574,10 @@ h1,h2,h3{margin:0}
 }
 @media(min-width:768px) and (max-width:800px){
   .co-grid{max-width:680px;margin:0 auto}
+}
+@media(max-width:767px){
+  .site-footer{padding-bottom:calc(22px + 76px + env(safe-area-inset-bottom,0px))}
+  body{padding-bottom:0}
 }
 </style>
 </head>
@@ -1165,32 +1169,23 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
   wake();
 })();
 
-/* ---------- ভিডিও: সাউন্ডসহ অটোপ্লে চেষ্টা; ব্রাউজার আটকালে মিউটে চলে, প্রথম ট্যাপ/ক্লিকেই সাউন্ড চালু ---------- */
+/* ---------- ভিডিও: সাউন্ডসহ অটোপ্লে চেষ্টা; ব্রাউজার আটকালে মিউটে চলে, শুধু "সাউন্ড চালু করুন" বাটনে ক্লিক করলে সাউন্ড চালু ---------- */
 (function(){
   const v=document.getElementById('heroVideo');if(!v)return;
-  let done=false;
   function unmute(){
-    if(done)return;done=true;
-    ['click','touchend','keydown'].forEach(e=>document.removeEventListener(e,onGesture,true));
     v.muted=false;
     try{v.volume=1}catch(e){}
     const p=v.play();p&&p.catch&&p.catch(()=>{});
   }
-  function onGesture(e){
-    if(e.target&&e.target.closest&&e.target.closest('.vc'))return; // কন্ট্রোল বারের নিজস্ব বাটন নিজে সামলাবে
-    unmute();
-  }
-  function listen(){['click','touchend','keydown'].forEach(e=>document.addEventListener(e,onGesture,true))}
   function tryUnmutedAutoplay(){
     v.muted=false;
     try{v.volume=1}catch(e){}
     const p=v.play();
     if(p&&p.then){
-      p.then(()=>{done=true}).catch(()=>{
-        // ব্রাউজার সাউন্ডসহ অটোপ্লে আটকেছে: মিউটে চালাও, প্রথম ইন্টারঅ্যাকশনে সাউন্ড অন
+      p.catch(()=>{
+        // ব্রাউজার সাউন্ডসহ অটোপ্লে আটকেছে: মিউটে চালাও, বাটনে ক্লিক না করা পর্যন্ত মিউট থাকবে
         v.muted=true;
         const q=v.play();q&&q.catch&&q.catch(()=>{});
-        listen();
       });
     }
   }
@@ -1198,7 +1193,12 @@ fbq('track','ViewContent',{content_name:'Baby Blanket Combo',content_ids:['89'],
   if(sb){
     const sync=()=>{sb.hidden=!(v.muted||v.volume===0)};
     v.addEventListener('volumechange',sync);sync();
-    sb.addEventListener('click',e=>{e.stopPropagation();unmute();v.muted=false;if(v.volume===0){try{v.volume=1}catch(x){}}sync()});
+    sb.addEventListener('click',e=>{
+      e.stopPropagation();
+      unmute();
+      if(v.volume===0){try{v.volume=1}catch(x){}}
+      sync();
+    });
   }
   if(v.readyState>=2)tryUnmutedAutoplay();
   else v.addEventListener('loadeddata',tryUnmutedAutoplay,{once:true});
